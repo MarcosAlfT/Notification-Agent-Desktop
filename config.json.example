@@ -1,0 +1,73 @@
+{
+  "proyecto": {
+    "nombre": "Casa Lucia en Ibarra",
+    "ubicacion": "Ibarra",
+    "descripcion": "Descripcion del proyecto...",
+    "precio": "$89.000",
+    "area": "120,50 m2",
+    "reserva": "5%",
+    "entrega": "Inmediata",
+    "caracteristicas": ["Caracteristica 1", "Caracteristica 2"],
+    "imagenes": ["assets/proyecto_1.jpg"]
+  },
+  "propietario": {
+    "nombre": "PAOLA ALEXANDRA LUNA VIVEROS",
+    "cargo": "Gestora inmobiliaria",
+    "empresa": "Mutualista Pichincha",
+    "telefono": "+593 98 193 0586",
+    "email": "paola.luna@mutualista.com"
+  },
+  "email": {
+    "remitente": "paola.luna@mutualista.com",
+    "asunto": "{{ProyectoNombre}} - Tu oportunidad de inversion",
+    "colorPrimario": "#2E75B6",
+    "colorSecundario": "#4A90D9",
+    "logo": "assets/logo.png"
+  },
+  "whatsappManual": {
+    "habilitado": true,
+    "numeroWhatsApp": "+593981930586"
+  },
+  "googleContacts": {
+    "habilitado": true,
+    "grupoNombre": "MutualistaP",
+    "codigoPaisPorDefecto": "+593"
+  },
+  "opcionesRespuesta": [
+    {
+      "codigo": "mas_info",
+      "texto": "Quiero mas informacion",
+      "accionSugerida": "Enviar email de mas informacion",
+      "prioridad": "Media"
+    },
+    {
+      "codigo": "contactarme",
+      "texto": "Quiero que una persona me contacte",
+      "accionSugerida": "Crear seguimiento manual",
+      "prioridad": "Alta"
+    },
+    {
+      "codigo": "no_interesa",
+      "texto": "No estoy interesado ahora",
+      "accionSugerida": "No contactar por ahora",
+      "prioridad": "Baja"
+    },
+    {
+      "codigo": "desea_calificacion",
+      "texto": "Quiero que me realicen una calificacion de credito",
+      "accionSugerida": "Contactar urgente",
+      "prioridad": "Urgente"
+    }
+  ],
+  "googleAppsScript": {
+    "urlRespuestas": "https://script.google.com/macros/s/ID/exec?token=TOKEN&export=csv"
+  },
+  "validacion": {
+    "maxFilasExcel": 100
+  },
+  "envio": {
+    "pausaEntreCorreos": 3,
+    "lotesPorPausa": 10,
+    "pausaLargaSegundos": 30
+  }
+}
